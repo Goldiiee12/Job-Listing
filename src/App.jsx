@@ -62,7 +62,8 @@ const App = () => {
         loader={jobLoader} />
         <Route path='*' element={<NotFoundPage />} />
       </Route>
-    )
+    ),
+    { basename: import.meta.env.BASE_URL }
   );
 
   return <RouterProvider router={router} />;
